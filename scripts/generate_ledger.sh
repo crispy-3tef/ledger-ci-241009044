@@ -55,8 +55,6 @@ cat <<EOF
 ## Breakdown by Category
 EOF
 
-CARD_NUMBER=4111-2222-3333-4444
-
 for category in "${!cat_tx[@]}"; do
     tx_count=${cat_tx["$category"]:-0}
     app_amount=${cat_approved["$category"]:-0}
